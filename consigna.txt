@@ -1,0 +1,41 @@
+Ya publiqué para que se agreguen a un grupo en campus.
+
+
+
+Que tienen que hacer ?
+
+
+
+1- Investigar el tema que les tocará y buscar la forma de expicarlo.
+
+2- Preparar un demo donde todo funcione, tiene que ser práctica y en tiempo real.
+
+3- Explicar casos cuando NO funciona la demo, ejemplo "puse la app atras de un WAF en AWS y falla"
+
+4- Preparar un PPT para el dia de la demo como ayuda de lo que van a mostrar.
+
+5- Tiempo aproximado de exposición 40 minutos.
+
+6- Todos los integrantes del grupo tienen que estar presentes y participar de la exposición.
+
+7- Durante la exposición deben hacer preguntas a los asistentes sobre lo que se expone.
+
+
+
+Se evalua:
+
+Exposición Oral
+Presentación (PPT)
+Demo
+Preguntas a los asistentes
+
+Ya les pase en otro anuncio lo que tienen que hacer y sumo algo, no pueden repetir herramientas ni VMs vistas en clase, la idea es que hagan un demo mostrando cosas "nuevas"
+
+
+
+Cualquier duda me van preguntando los Lunes o por mail o si quieren mas agilidad armo un grupo de Telegram.
+
+
+
+
+TEMA OTORGADO: Reconocimiento externo
